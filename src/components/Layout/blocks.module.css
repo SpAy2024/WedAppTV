@@ -1,0 +1,3 @@
+.heading { padding-top: 6rem; }
+.heading h1 { font-size: 5.6rem; line-height: 1.2; }
+.heading p { color: var(--muted); font-size: 2.6rem; }

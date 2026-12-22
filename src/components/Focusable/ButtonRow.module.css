@@ -1,0 +1,21 @@
+.row { display: flex; }
+
+.button {
+  padding: 1.6rem 3.2rem;
+  margin-right: 2rem;
+  border: 0.4rem solid transparent;
+  border-radius: 0.8rem;
+  background: rgba(90, 90, 100, 0.65);
+  font-weight: bold;
+  white-space: nowrap;
+  transition: transform 0.15s ease;
+}
+
+.primary { background: var(--red); }
+
+.focused {
+  background: #fff;
+  color: #0a0a0c;
+  border-color: var(--red);
+  transform: scale(1.06);
+}

@@ -1,0 +1,30 @@
+{
+  "rules": {
+    "users": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid",
+        "profiles": {
+          "$profileId": {
+            "favorites": {
+              "$id": { ".validate": "newData.hasChildren(['item', 'addedAt']) && newData.child('item/id').val() === $id" }
+            },
+            "progress": {
+              "$id": {
+                ".validate": "newData.hasChildren(['contentId', 'position', 'duration', 'updatedAt', 'item']) && newData.child('contentId').val() === $id && newData.child('position').isNumber() && newData.child('duration').isNumber()"
+              }
+            },
+            "history": {
+              "$key": {
+                ".validate": "newData.hasChildren(['contentId', 'position', 'duration', 'updatedAt', 'item']) && newData.child('position').isNumber() && newData.child('duration').isNumber()"
+              }
+            },
+            "settings": { ".validate": "newData.child('autoplayNext').isBoolean()" },
+            "$other": { ".validate": false }
+          }
+        },
+        "$other": { ".validate": false }
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+.title { height: 5rem; font-size: 3.2rem; line-height: 5rem; }
+.viewport { position: relative; height: 34rem; }
+.track { position: absolute; top: 2rem; left: 0; transition: transform 0.22s ease-out; }
+
+.card {
+  position: absolute;
+  top: 0;
+  width: 20rem;
+  height: 30rem;
+  padding: 1rem;
+  border: 0.4rem solid transparent;
+  border-radius: 1.2rem;
+  text-align: center;
+}
+
+.focused { border-color: #fff; background: var(--surface-2); }
+
+.photo { width: 17.2rem; height: 20rem; overflow: hidden; border-radius: 0.8rem; }
+.photo img { width: 100%; height: 100%; object-fit: cover; }
+
+.name, .character { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.name { margin-top: 0.8rem; font-size: 2rem; font-weight: bold; }
+.character { color: var(--muted); font-size: 1.8rem; }

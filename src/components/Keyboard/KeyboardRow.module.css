@@ -1,0 +1,18 @@
+.row { display: flex; height: 8.4rem; }
+
+.key {
+  width: 10.6rem;
+  height: 7.2rem;
+  margin-right: 1.2rem;
+  border: 0.4rem solid transparent;
+  border-radius: 0.8rem;
+  background: var(--surface-2);
+  font-size: 3rem;
+  font-weight: bold;
+  line-height: 6.4rem;
+  text-align: center;
+}
+
+.wide { width: 34rem; font-size: 2.4rem; }
+
+.focused { border-color: var(--red); background: #fff; color: #0a0a0c; }

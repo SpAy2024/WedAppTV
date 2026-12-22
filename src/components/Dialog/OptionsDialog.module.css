@@ -1,0 +1,25 @@
+.overlay {
+  position: fixed;
+  z-index: 30;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  justify-content: flex-end;
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.box { width: 70rem; padding: 12rem 6rem; background: var(--surface); }
+.box h2 { margin-bottom: 4rem; font-size: 4.8rem; }
+
+.option {
+  height: 8rem;
+  margin-bottom: 1.2rem;
+  padding: 0 3rem;
+  border-radius: 0.8rem;
+  background: var(--surface-2);
+  line-height: 8rem;
+}
+
+.focused { background: var(--red); font-weight: bold; }

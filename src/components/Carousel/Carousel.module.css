@@ -1,0 +1,29 @@
+.row { height: 46rem; }
+
+.title { height: 5rem; font-size: 3.2rem; line-height: 5rem; }
+
+.viewport { position: relative; height: 38rem; }
+
+.track {
+  position: absolute;
+  top: 2rem;
+  left: 0;
+  transition: transform 0.22s ease-out;
+}
+
+.card {
+  position: absolute;
+  top: 0;
+  width: 22rem;
+  height: 33rem;
+  border: 0.5rem solid transparent;
+  border-radius: 1.2rem;
+  transition: transform 0.15s ease-out;
+}
+
+.focused {
+  z-index: 2;
+  border-color: #fff;
+  box-shadow: 0 0 3rem rgba(229, 9, 40, 0.9);
+  transform: scale(1.09);
+}

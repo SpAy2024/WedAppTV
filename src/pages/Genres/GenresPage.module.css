@@ -1,0 +1,4 @@
+.subtitle { padding-top: 1rem; color: var(--muted); font-size: 3.2rem; }
+.status { padding-top: 24rem; }
+.status h1 { font-size: 6.4rem; }
+.status p { margin: 3rem 0 4rem; color: var(--muted); font-size: 3rem; }

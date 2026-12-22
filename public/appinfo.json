@@ -1,0 +1,15 @@
+{
+  "id": "com.spaytv.app",
+  "version": "0.6.0",
+  "vendor": "SPAY TV",
+  "type": "web",
+  "main": "index.html",
+  "title": "SPAY TV",
+  "appDescription": "Streaming de peliculas y series para LG Smart TV",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "splashBackground": "splash.png",
+  "iconColor": "#0a0a0c",
+  "resolution": "1920x1080",
+  "disableBackHistoryAPI": true
+}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SPAY TV</title>
+    <script>
+      // ES5 y en línea: debe ejecutarse ANTES del bundle.
+      // webOS 4.x (Chromium 53) no tiene Object.getOwnPropertyDescriptors y el código
+      // que genera la compilación para {...objeto} la guarda al arrancar.
+      if (!Object.getOwnPropertyDescriptors) {
+        Object.getOwnPropertyDescriptors = function (source) {
+          var keys = Object.getOwnPropertyNames(source);
+          if (Object.getOwnPropertySymbols) keys = keys.concat(Object.getOwnPropertySymbols(source));
+          var result = {};
+          for (var i = 0; i < keys.length; i++) {
+            Object.defineProperty(result, keys[i], {
+              value: Object.getOwnPropertyDescriptor(source, keys[i]),
+              enumerable: true, configurable: true, writable: true
+            });
+          }
+          return result;
+        };
+      }
+      // Si la app no llega a dibujarse, se explica en pantalla en lugar de quedar en negro.
+      (function () {
+        function report(detail) {
+          var boot = document.getElementById('boot');
+          if (!boot) return;
+          boot.textContent = 'No se pudo iniciar SPAY TV. Pulsa BACK para salir. (' + detail + ')';
+        }
+        window.addEventListener('error', function (event) {
+          if (event.message) report(event.message);
+        });
+        window.addEventListener('keydown', function (event) {
+          if (event.keyCode === 461 && document.getElementById('boot')) window.close();
+        });
+        setTimeout(function () { report('sin respuesta'); }, 20000);
+      })();
+    </script>
+  </head>
+  <body style="margin: 0; background: #0a0a0c">
+    <div id="root">
+      <p id="boot" style="padding: 40vh 10vw; color: #f5f5f7; font: 2vw Arial, sans-serif; text-align: center">
+        Iniciando SPAY TV…
+      </p>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

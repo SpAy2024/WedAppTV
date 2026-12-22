@@ -1,0 +1,46 @@
+.hero { position: relative; height: 70rem; }
+
+.backdrop, .shadeSide, .shadeBottom {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: -16rem;
+}
+
+.backdrop {
+  background-size: cover;
+  background-position: center top;
+  animation: fadeIn 0.7s ease;
+}
+
+.shadeSide {
+  background: linear-gradient(90deg, rgba(10, 10, 12, 0.95) 0%, rgba(10, 10, 12, 0.65) 45%, rgba(10, 10, 12, 0) 80%);
+}
+
+.shadeBottom {
+  background: linear-gradient(0deg, #0a0a0c 0%, rgba(10, 10, 12, 0) 45%);
+}
+
+.content { position: absolute; left: 0; bottom: 4rem; right: 6rem; }
+
+.title { max-width: 120rem; font-size: 8rem; line-height: 1.05; }
+
+.meta { display: flex; align-items: center; margin: 1.6rem 0; color: var(--muted); }
+
+.meta > span { margin-right: 2.4rem; }
+
+.cert { padding: 0 1rem; border: 0.2rem solid var(--muted); border-radius: 0.4rem; }
+
+.description {
+  max-width: 90rem;
+  max-height: 10.2rem;
+  margin-bottom: 3.2rem;
+  overflow: hidden;
+  font-size: 2.6rem;
+  line-height: 3.4rem;
+}
+
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+.label { color: var(--red); font-size: 2.8rem; font-weight: bold; text-transform: uppercase; }

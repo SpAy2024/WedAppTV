@@ -1,0 +1,16 @@
+.screen { padding-top: 24rem; animation: pulse 1.2s ease-in-out infinite alternate; }
+
+.hero { width: 90rem; height: 36rem; margin-bottom: 12rem; border-radius: 1.2rem; background: var(--surface); }
+
+.row { display: flex; }
+
+.card {
+  flex-shrink: 0;
+  width: 22rem;
+  height: 33rem;
+  margin-right: 2.4rem;
+  border-radius: 0.8rem;
+  background: var(--surface-2);
+}
+
+@keyframes pulse { from { opacity: 0.5; } to { opacity: 1; } }

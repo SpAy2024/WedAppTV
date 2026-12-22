@@ -1,0 +1,18 @@
+.line { display: flex; padding-top: 2rem; }
+
+.card {
+  flex-shrink: 0;
+  width: 22rem;
+  height: 33rem;
+  margin-right: 2.4rem;
+  border: 0.5rem solid transparent;
+  border-radius: 1.2rem;
+  transition: transform 0.15s ease-out;
+}
+
+.focused {
+  z-index: 2;
+  border-color: #fff;
+  box-shadow: 0 0 3rem rgba(229, 9, 40, 0.9);
+  transform: scale(1.07);
+}

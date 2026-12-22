@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>SPAY TV - Tráiler</title>
+  <style>html,body,iframe{margin:0;width:100%;height:100%;border:0;background:#000;overflow:hidden}</style>
+</head>
+<body>
+<script>
+  // Publica este archivo en tu propio HTTPS y usa su dirección en VITE_TRAILER_PLAYER_URL.
+  var match = /[?&]v=([\w-]{6,20})(&|$)/.exec(location.search);
+  if (match) {
+    var frame = document.createElement('iframe');
+    frame.src = 'https://www.youtube-nocookie.com/embed/' + match[1] + '?autoplay=1&controls=0&rel=0&playsinline=1';
+    frame.allow = 'autoplay; encrypted-media';
+    frame.referrerPolicy = 'strict-origin-when-cross-origin';
+    frame.tabIndex = -1;
+    document.body.appendChild(frame);
+  }
+</script>
+</body>
+</html>

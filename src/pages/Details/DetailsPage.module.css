@@ -1,0 +1,33 @@
+.main { position: relative; height: 82rem; }
+
+.backdrop, .shade { position: absolute; top: 0; right: 0; bottom: 0; left: -16rem; }
+.backdrop { background-size: cover; background-position: center top; }
+
+.shade {
+  background:
+    linear-gradient(0deg, #0a0a0c 0%, rgba(10, 10, 12, 0) 35%),
+    linear-gradient(90deg, rgba(10, 10, 12, 0.96) 0%, rgba(10, 10, 12, 0.85) 55%, rgba(10, 10, 12, 0.35) 100%);
+}
+
+.poster {
+  position: absolute;
+  top: 14rem;
+  left: 0;
+  width: 38rem;
+  height: 57rem;
+  overflow: hidden;
+  border-radius: 1.2rem;
+}
+
+.poster img { width: 100%; height: 100%; object-fit: cover; }
+
+.info { position: absolute; top: 12rem; left: 44rem; right: 6rem; }
+
+.title { font-size: 6.4rem; line-height: 1.1; }
+.original { color: var(--muted); font-size: 2.4rem; }
+.facts { display: flex; flex-wrap: wrap; align-items: center; margin: 1.6rem 0; color: var(--muted); }
+.facts > span { margin-right: 2.4rem; }
+.cert { padding: 0 1rem; border: 0.2rem solid var(--muted); border-radius: 0.4rem; }
+.synopsis { max-width: 110rem; font-size: 2.6rem; line-height: 3.6rem; }
+.credit { margin-top: 1.6rem; color: var(--muted); }
+.notice { min-height: 3.4rem; margin: 1rem 0 1.4rem; color: var(--muted); font-size: 2.2rem; }
