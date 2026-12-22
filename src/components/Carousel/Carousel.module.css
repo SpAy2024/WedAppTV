@@ -27,3 +27,32 @@
   box-shadow: 0 0 3rem rgba(229, 9, 40, 0.9);
   transform: scale(1.09);
 }
+
+@media screen and (max-width: 768px) {
+  .row {
+    height: 46rem;
+    padding-left: 2rem;
+  }
+
+  .title {
+    height: 6rem;
+    font-size: 4rem;
+    line-height: 6rem;
+  }
+
+  .viewport {
+    height: 38rem;
+    overflow: hidden;
+  }
+
+  .track {
+    top: 2rem;
+  }
+
+  .card {
+    width: 21rem;
+    height: 32rem;
+    border-width: 0.5rem;
+    border-radius: 1.5rem;
+  }
+}

@@ -14,3 +14,24 @@
   color: var(--muted);
   font-size: 1.8rem;
 }
+
+@media screen and (max-width: 768px) {
+  .scroller {
+    width: 100%;
+  }
+
+  .error {
+    padding: 15rem 4rem;
+  }
+
+  .error p {
+    margin-bottom: 3rem;
+    font-size: 3.5rem;
+  }
+
+  .demo {
+    top: 1rem;
+    right: 1rem;
+    font-size: 2rem;
+  }
+}

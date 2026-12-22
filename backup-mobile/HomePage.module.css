@@ -1,0 +1,16 @@
+.scroller { transition: transform 0.28s ease-out; }
+
+.error { padding-top: 40rem; }
+.error p { margin-bottom: 3rem; font-size: 4rem; }
+
+.demo {
+  position: absolute;
+  z-index: 5;
+  top: 3rem;
+  right: 4rem;
+  padding: 0.6rem 1.6rem;
+  border-radius: 0.6rem;
+  background: rgba(0, 0, 0, 0.7);
+  color: var(--muted);
+  font-size: 1.8rem;
+}

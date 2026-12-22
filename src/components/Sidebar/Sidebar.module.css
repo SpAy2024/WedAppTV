@@ -50,3 +50,76 @@
 
 .label { margin-left: 3rem; font-size: 3rem; opacity: 0; transition: opacity 0.2s; }
 .open .label { opacity: 1; }
+
+@media screen and (max-width: 768px) {
+  .sidebar,
+  .open {
+    position: fixed;
+    z-index: 100;
+    top: auto;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 15rem;
+    padding: 0;
+    overflow: visible;
+    background: #111115;
+    box-shadow: 0 -1rem 4rem rgba(0, 0, 0, 0.65);
+    transition: none;
+  }
+
+  .logo {
+    display: none;
+  }
+
+  .list {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+    height: 100%;
+  }
+
+  .list li {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .item,
+  .open .item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 14rem;
+    margin: 0;
+    padding: 0.5rem 0;
+    border-radius: 0;
+  }
+
+  .icon {
+    width: 4rem;
+    height: 4rem;
+  }
+
+  .label,
+  .open .label {
+    display: block;
+    margin: 0.5rem 0 0;
+    font-size: 2.2rem;
+    line-height: 1.2;
+    opacity: 1;
+    text-align: center;
+  }
+
+  .current {
+    box-shadow: inset 0 0.6rem 0 var(--red);
+  }
+
+  .focused {
+    background: #29292f;
+    color: #fff;
+  }
+}
