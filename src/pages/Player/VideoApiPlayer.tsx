@@ -6,9 +6,10 @@ import { PLAYER_SCOPE } from './PlayerSession';
 import styles from './PlayerPage.module.css';
 
 const VIDEOAPI_ORIGIN = (import.meta.env.VITE_VIDEOAPI_BASE_URL || 'https://videoapi.la').replace(/\/+$/, '');
+const VIDEOAPI_PROXY = 'https://spay-tv-videoapi.alexvillanuevas2026.workers.dev';
 // La consulta exists usa una ruta del mismo origen para evitar CORS en el navegador.
 // En desarrollo Vite la reenvía a VideoAPI; en producción configura el proxy del hosting.
-const VIDEOAPI_API_PROXY = (import.meta.env.VITE_VIDEOAPI_API_PROXY || '/videoapi').replace(/\/+$/, '');
+//const VIDEOAPI_API_PROXY = (import.meta.env.VITE_VIDEOAPI_API_PROXY || '/videoapi').replace(/\/+$/, '');
 
 type EmbedKind = 'movie' | 'tv' | 'anime' | 'novel' | 'wwe';
 
@@ -55,7 +56,10 @@ export function VideoApiPlayer({ item, season, episode, startAt, next, onEpisode
       ? `/api/v1/public/exists/movie/${item.tmdbId}`
       : `/api/v1/public/exists/${kind}/${item.tmdbId}/${season}/${episode}`;
 
-    fetch(`${VIDEOAPI_API_PROXY}${existsPath}`, { method: 'GET', headers: { Accept: 'application/json' } })
+   fetch(`${VIDEOAPI_PROXY}${existsPath}`, {
+  method: 'GET',
+  headers: { Accept: 'application/json' },
+})
       .then(async (response) => {
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         return response.json();
